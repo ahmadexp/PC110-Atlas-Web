@@ -1,0 +1,1574 @@
+[
+  {
+    "id" : "escape",
+    "label" : "Escape",
+    "output" : {
+      "normal" : 283,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        30,
+        1006,
+        69,
+        48
+      ]
+    ]
+  },
+  {
+    "id" : "print-screen",
+    "label" : "Print Screen, Fn Num Lock",
+    "output" : {
+      "normal" : 21504,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        574,
+        1006,
+        69,
+        48
+      ]
+    ]
+  },
+  {
+    "id" : "num-lock",
+    "label" : "Num Lock, Fn Scroll Lock",
+    "output" : {
+      "name" : "numLock",
+      "type" : "lock"
+    },
+    "rects" : [
+      [
+        643,
+        1006,
+        68,
+        48
+      ]
+    ]
+  },
+  {
+    "id" : "pause",
+    "label" : "Pause Break",
+    "output" : {
+      "control" : 17920,
+      "normal" : 17920,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        711,
+        1006,
+        68,
+        48
+      ]
+    ]
+  },
+  {
+    "id" : "insert",
+    "label" : "Insert",
+    "output" : {
+      "alt" : 41472,
+      "control" : 37376,
+      "normal" : 20992,
+      "shifted" : 20992,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        844,
+        1006,
+        69,
+        48
+      ]
+    ]
+  },
+  {
+    "id" : "home",
+    "label" : "Home",
+    "output" : {
+      "alt" : 38656,
+      "control" : 30464,
+      "normal" : 18176,
+      "shifted" : 18176,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        913,
+        1006,
+        68,
+        48
+      ]
+    ]
+  },
+  {
+    "id" : "page-up",
+    "label" : "Page Up",
+    "output" : {
+      "alt" : 39168,
+      "control" : 33792,
+      "normal" : 18688,
+      "shifted" : 18688,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        981,
+        1006,
+        69,
+        48
+      ]
+    ]
+  },
+  {
+    "id" : "f1",
+    "label" : "F1",
+    "output" : {
+      "number" : 1,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        30,
+        1054,
+        69,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f2",
+    "label" : "F2",
+    "output" : {
+      "number" : 2,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        99,
+        1054,
+        67,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f3",
+    "label" : "F3",
+    "output" : {
+      "number" : 3,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        166,
+        1054,
+        67,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f4",
+    "label" : "F4",
+    "output" : {
+      "number" : 4,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        233,
+        1054,
+        67,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f5",
+    "label" : "F5",
+    "output" : {
+      "number" : 5,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        300,
+        1054,
+        68,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f6",
+    "label" : "F6",
+    "output" : {
+      "number" : 6,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        368,
+        1054,
+        67,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f7",
+    "label" : "F7",
+    "output" : {
+      "number" : 7,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        435,
+        1054,
+        67,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f8",
+    "label" : "F8",
+    "output" : {
+      "number" : 8,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        502,
+        1054,
+        67,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f9",
+    "label" : "F9",
+    "output" : {
+      "number" : 9,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        574,
+        1054,
+        69,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f10",
+    "label" : "F10",
+    "output" : {
+      "number" : 10,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        643,
+        1054,
+        68,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f11",
+    "label" : "F11",
+    "output" : {
+      "number" : 11,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        711,
+        1054,
+        68,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "f12",
+    "label" : "F12",
+    "output" : {
+      "number" : 12,
+      "type" : "function"
+    },
+    "rects" : [
+      [
+        779,
+        1054,
+        65,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "delete",
+    "label" : "Delete",
+    "output" : {
+      "alt" : 41728,
+      "control" : 37632,
+      "normal" : 21248,
+      "shifted" : 21248,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        844,
+        1054,
+        69,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "end",
+    "label" : "End",
+    "output" : {
+      "alt" : 40704,
+      "control" : 29952,
+      "normal" : 20224,
+      "shifted" : 20224,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        913,
+        1054,
+        68,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "page-down",
+    "label" : "Page Down",
+    "output" : {
+      "alt" : 41216,
+      "control" : 30208,
+      "normal" : 20736,
+      "shifted" : 20736,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        981,
+        1054,
+        69,
+        58
+      ]
+    ]
+  },
+  {
+    "id" : "zenkaku",
+    "label" : "Hankaku Zenkaku Kanji",
+    "output" : {
+      "normal" : 10496,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        30,
+        1113,
+        69,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-1",
+    "label" : "1",
+    "output" : {
+      "normal" : 49,
+      "scan" : 2,
+      "shifted" : 33,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        99,
+        1113,
+        67,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-2",
+    "label" : "2",
+    "output" : {
+      "normal" : 50,
+      "scan" : 3,
+      "shifted" : 34,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        166,
+        1113,
+        67,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-3",
+    "label" : "3",
+    "output" : {
+      "normal" : 51,
+      "scan" : 4,
+      "shifted" : 35,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        233,
+        1113,
+        67,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-4",
+    "label" : "4",
+    "output" : {
+      "normal" : 52,
+      "scan" : 5,
+      "shifted" : 36,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        300,
+        1113,
+        67,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-5",
+    "label" : "5",
+    "output" : {
+      "normal" : 53,
+      "scan" : 6,
+      "shifted" : 37,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        367,
+        1113,
+        68,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-6",
+    "label" : "6",
+    "output" : {
+      "normal" : 54,
+      "scan" : 7,
+      "shifted" : 38,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        435,
+        1113,
+        67,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-7",
+    "label" : "7",
+    "output" : {
+      "normal" : 55,
+      "scan" : 8,
+      "shifted" : 39,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        502,
+        1113,
+        67,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-8",
+    "label" : "8",
+    "output" : {
+      "normal" : 56,
+      "scan" : 9,
+      "shifted" : 40,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        574,
+        1113,
+        69,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-9",
+    "label" : "9",
+    "output" : {
+      "normal" : 57,
+      "scan" : 10,
+      "shifted" : 41,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        643,
+        1113,
+        68,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "digit-0",
+    "label" : "0",
+    "output" : {
+      "normal" : 48,
+      "scan" : 11,
+      "shifted" : 126,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        711,
+        1113,
+        68,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "minus",
+    "label" : "Minus Equals",
+    "output" : {
+      "normal" : 45,
+      "scan" : 12,
+      "shifted" : 61,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        779,
+        1113,
+        67,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "caret",
+    "label" : "Caret Tilde",
+    "output" : {
+      "normal" : 94,
+      "scan" : 13,
+      "shifted" : 126,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        846,
+        1113,
+        67,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "yen",
+    "label" : "Yen Pipe",
+    "output" : {
+      "normal" : 92,
+      "scan" : 125,
+      "shifted" : 124,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        913,
+        1113,
+        68,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "backspace",
+    "label" : "Backspace",
+    "output" : {
+      "normal" : 3592,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        981,
+        1113,
+        69,
+        65
+      ]
+    ]
+  },
+  {
+    "id" : "tab",
+    "label" : "Tab",
+    "output" : {
+      "normal" : 3849,
+      "shifted" : 3840,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        30,
+        1179,
+        80,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "q",
+    "label" : "Q",
+    "output" : {
+      "normal" : 113,
+      "scan" : 16,
+      "shifted" : 81,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        110,
+        1179,
+        67,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "w",
+    "label" : "W",
+    "output" : {
+      "normal" : 119,
+      "scan" : 17,
+      "shifted" : 87,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        177,
+        1179,
+        68,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "e",
+    "label" : "E",
+    "output" : {
+      "normal" : 101,
+      "scan" : 18,
+      "shifted" : 69,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        245,
+        1179,
+        69,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "r",
+    "label" : "R",
+    "output" : {
+      "normal" : 114,
+      "scan" : 19,
+      "shifted" : 82,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        314,
+        1179,
+        69,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "t",
+    "label" : "T",
+    "output" : {
+      "normal" : 116,
+      "scan" : 20,
+      "shifted" : 84,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        383,
+        1179,
+        69,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "y",
+    "label" : "Y",
+    "output" : {
+      "normal" : 121,
+      "scan" : 21,
+      "shifted" : 89,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        452,
+        1179,
+        69,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "u",
+    "label" : "U",
+    "output" : {
+      "normal" : 117,
+      "scan" : 22,
+      "shifted" : 85,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        521,
+        1179,
+        68,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "i",
+    "label" : "I",
+    "output" : {
+      "normal" : 105,
+      "scan" : 23,
+      "shifted" : 73,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        589,
+        1179,
+        68,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "o",
+    "label" : "O",
+    "output" : {
+      "normal" : 111,
+      "scan" : 24,
+      "shifted" : 79,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        657,
+        1179,
+        69,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "p",
+    "label" : "P",
+    "output" : {
+      "normal" : 112,
+      "scan" : 25,
+      "shifted" : 80,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        726,
+        1179,
+        68,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "at",
+    "label" : "At Grave",
+    "output" : {
+      "normal" : 64,
+      "scan" : 26,
+      "shifted" : 96,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        794,
+        1179,
+        68,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "left-bracket",
+    "label" : "Left Bracket Left Brace",
+    "output" : {
+      "normal" : 91,
+      "scan" : 27,
+      "shifted" : 123,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        862,
+        1179,
+        68,
+        61
+      ]
+    ]
+  },
+  {
+    "id" : "enter",
+    "label" : "Enter",
+    "output" : {
+      "normal" : 7181,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        930,
+        1179,
+        120,
+        61
+      ],
+      [
+        952,
+        1240,
+        98,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "caps-lock",
+    "label" : "Caps Lock",
+    "output" : {
+      "name" : "capsLock",
+      "type" : "lock"
+    },
+    "rects" : [
+      [
+        30,
+        1240,
+        98,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "a",
+    "label" : "A",
+    "output" : {
+      "normal" : 97,
+      "scan" : 30,
+      "shifted" : 65,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        128,
+        1240,
+        67,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "s",
+    "label" : "S",
+    "output" : {
+      "normal" : 115,
+      "scan" : 31,
+      "shifted" : 83,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        195,
+        1240,
+        69,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "d",
+    "label" : "D",
+    "output" : {
+      "normal" : 100,
+      "scan" : 32,
+      "shifted" : 68,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        264,
+        1240,
+        68,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "f",
+    "label" : "F",
+    "output" : {
+      "normal" : 102,
+      "scan" : 33,
+      "shifted" : 70,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        332,
+        1240,
+        69,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "g",
+    "label" : "G",
+    "output" : {
+      "normal" : 103,
+      "scan" : 34,
+      "shifted" : 71,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        401,
+        1240,
+        68,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "h",
+    "label" : "H",
+    "output" : {
+      "normal" : 104,
+      "scan" : 35,
+      "shifted" : 72,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        469,
+        1240,
+        68,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "j",
+    "label" : "J",
+    "output" : {
+      "normal" : 106,
+      "scan" : 36,
+      "shifted" : 74,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        537,
+        1240,
+        69,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "k",
+    "label" : "K",
+    "output" : {
+      "normal" : 107,
+      "scan" : 37,
+      "shifted" : 75,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        606,
+        1240,
+        67,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "l",
+    "label" : "L",
+    "output" : {
+      "normal" : 108,
+      "scan" : 38,
+      "shifted" : 76,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        673,
+        1240,
+        68,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "semicolon",
+    "label" : "Semicolon Plus",
+    "output" : {
+      "normal" : 59,
+      "scan" : 39,
+      "shifted" : 43,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        741,
+        1240,
+        68,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "colon",
+    "label" : "Colon Asterisk",
+    "output" : {
+      "normal" : 58,
+      "scan" : 40,
+      "shifted" : 42,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        809,
+        1240,
+        68,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "right-bracket",
+    "label" : "Right Bracket Right Brace",
+    "output" : {
+      "normal" : 93,
+      "scan" : 43,
+      "shifted" : 125,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        877,
+        1240,
+        75,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "left-shift",
+    "label" : "Left Shift",
+    "output" : {
+      "name" : "shift",
+      "type" : "modifier"
+    },
+    "rects" : [
+      [
+        30,
+        1303,
+        129,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "z",
+    "label" : "Z",
+    "output" : {
+      "normal" : 122,
+      "scan" : 44,
+      "shifted" : 90,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        159,
+        1303,
+        69,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "x",
+    "label" : "X",
+    "output" : {
+      "normal" : 120,
+      "scan" : 45,
+      "shifted" : 88,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        228,
+        1303,
+        69,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "c",
+    "label" : "C",
+    "output" : {
+      "normal" : 99,
+      "scan" : 46,
+      "shifted" : 67,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        297,
+        1303,
+        69,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "v",
+    "label" : "V",
+    "output" : {
+      "normal" : 118,
+      "scan" : 47,
+      "shifted" : 86,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        366,
+        1303,
+        69,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "b",
+    "label" : "B",
+    "output" : {
+      "normal" : 98,
+      "scan" : 48,
+      "shifted" : 66,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        435,
+        1303,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "n",
+    "label" : "N",
+    "output" : {
+      "normal" : 110,
+      "scan" : 49,
+      "shifted" : 78,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        503,
+        1303,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "m",
+    "label" : "M",
+    "output" : {
+      "normal" : 109,
+      "scan" : 50,
+      "shifted" : 77,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        571,
+        1303,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "comma",
+    "label" : "Comma Less Than",
+    "output" : {
+      "normal" : 44,
+      "scan" : 51,
+      "shifted" : 60,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        639,
+        1303,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "period",
+    "label" : "Period Greater Than",
+    "output" : {
+      "normal" : 46,
+      "scan" : 52,
+      "shifted" : 62,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        707,
+        1303,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "slash",
+    "label" : "Slash Question Mark",
+    "output" : {
+      "normal" : 47,
+      "scan" : 53,
+      "shifted" : 63,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        775,
+        1303,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "ro",
+    "label" : "Ro Backslash Underscore",
+    "output" : {
+      "normal" : 92,
+      "scan" : 115,
+      "shifted" : 95,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        843,
+        1303,
+        68,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "up-arrow",
+    "label" : "Up Arrow",
+    "output" : {
+      "alt" : 38912,
+      "control" : 36096,
+      "normal" : 18432,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        911,
+        1303,
+        69,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "right-shift",
+    "label" : "Right Shift",
+    "output" : {
+      "name" : "shift",
+      "type" : "modifier"
+    },
+    "rects" : [
+      [
+        980,
+        1303,
+        70,
+        68
+      ]
+    ]
+  },
+  {
+    "id" : "left-control",
+    "label" : "Left Control",
+    "output" : {
+      "name" : "control",
+      "type" : "modifier"
+    },
+    "rects" : [
+      [
+        30,
+        1371,
+        96,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "fn",
+    "label" : "Fn",
+    "output" : {
+      "name" : "fn",
+      "type" : "modifier"
+    },
+    "rects" : [
+      [
+        126,
+        1371,
+        69,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "left-alt",
+    "label" : "Left Alt",
+    "output" : {
+      "name" : "alt",
+      "type" : "modifier"
+    },
+    "rects" : [
+      [
+        195,
+        1371,
+        86,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "muhenkan",
+    "label" : "Muhenkan No Convert",
+    "output" : {
+      "normal" : 31488,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        281,
+        1371,
+        86,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "space",
+    "label" : "Space",
+    "output" : {
+      "normal" : 32,
+      "scan" : 57,
+      "shifted" : 32,
+      "type" : "printable"
+    },
+    "rects" : [
+      [
+        367,
+        1371,
+        170,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "henkan",
+    "label" : "Henkan Previous Candidate",
+    "output" : {
+      "normal" : 30976,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        537,
+        1371,
+        85,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "kana",
+    "label" : "Katakana",
+    "output" : {
+      "normal" : 28672,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        622,
+        1371,
+        70,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "right-alt",
+    "label" : "Right Alt",
+    "output" : {
+      "name" : "alt",
+      "type" : "modifier"
+    },
+    "rects" : [
+      [
+        692,
+        1371,
+        74,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "right-control",
+    "label" : "Right Control",
+    "output" : {
+      "name" : "control",
+      "type" : "modifier"
+    },
+    "rects" : [
+      [
+        766,
+        1371,
+        77,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "left-arrow",
+    "label" : "Left Arrow",
+    "output" : {
+      "alt" : 39680,
+      "control" : 29440,
+      "normal" : 19200,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        843,
+        1371,
+        68,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "down-arrow",
+    "label" : "Down Arrow",
+    "output" : {
+      "alt" : 40960,
+      "control" : 37120,
+      "normal" : 20480,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        911,
+        1371,
+        69,
+        63
+      ]
+    ]
+  },
+  {
+    "id" : "right-arrow",
+    "label" : "Right Arrow",
+    "output" : {
+      "alt" : 40192,
+      "control" : 29696,
+      "normal" : 19712,
+      "type" : "bios"
+    },
+    "rects" : [
+      [
+        980,
+        1371,
+        70,
+        63
+      ]
+    ]
+  }
+]

@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "sourceRepository": "https://github.com/ahmadexp/Open-Source-PC110",
+  "sourceRevision": "2ccf9a120838021f615b74344e5fba3ddadd1e80",
+  "coordinateSpace": "KiCad Edge.Cuts, top-view millimetres",
+  "assemblyImagesModified": false,
+  "rasterDPI": 600,
+  "maskSupersampling": 4,
+  "maxArcStepRadians": 0.15,
+  "generator": "Scripts/generate-android-pcb-copper.py",
+  "kicadVersion": "10.0.5",
+  "imageMagickVersion": "Version: ImageMagick 7.1.1-47 Q16-HDRI x86_64 22763 https://imagemagick.org",
+  "boards": {
+    "mainboard": {
+      "sourceSHA256": "fbf2ec9c04eefd1adae93203e78e4fce2dd570d2282fb28f4037858f8d77da1a",
+      "sourcePath": "PCB/Mainboard/PC110.kicad_pcb",
+      "boundsMM": [
+        71.46,
+        40.859998,
+        150.05,
+        107.35009500000001
+      ],
+      "textureSize": [
+        1600,
+        1145
+      ],
+      "outerVertices": 166,
+      "edgeCutoutLoops": 2,
+      "edgeCircles": 22,
+      "padDrills": 25,
+      "padSlots": 4,
+      "vias": 6088,
+      "copperLayers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "In3.Cu",
+        "In4.Cu",
+        "In5.Cu",
+        "In6.Cu",
+        "In7.Cu",
+        "In8.Cu",
+        "B.Cu"
+      ],
+      "textures": {
+        "PCBLayers/cad-F_Cu.png": "fb811990f54a4b28077e088d35ac4c32f5b1af1a4ac0c82031039a0ce1076b14",
+        "PCBLayers/cad-In1_Cu.png": "ce2b358aaad392fe5ea5aba632a7465bfda94483f23965d43c8b1bcff0effa9b",
+        "PCBLayers/cad-In2_Cu.png": "de77a8a396587768be93228b76eaa7848ccc3d965eadc5f1577c66cd1b3a85bf",
+        "PCBLayers/cad-In3_Cu.png": "c2be86b44eaa8b7ce91f8458bcbc7db55db4a49b9f241ab5a53483f61d04c550",
+        "PCBLayers/cad-In4_Cu.png": "d9b5e057a41afcda43d8e45de115abef28897845d7a45a6adb57cd9fd28ce75e",
+        "PCBLayers/cad-In5_Cu.png": "511b7e9eb3e21e2982b541faeaf601534a10ce17df963a1c12fa3668ffabba05",
+        "PCBLayers/cad-In6_Cu.png": "d9918ff1b80d9406ba69eb472f7649cf9b2d4d6d69fb882d53b10c2bc3bcd354",
+        "PCBLayers/cad-In7_Cu.png": "099796511c73416db9ccadd4f622b0e70eae71e36d86602ca555c60abad8b503",
+        "PCBLayers/cad-In8_Cu.png": "cb7ce2c581a7872b8fa47fef31c0cdf5d89383a288bc39e6c14203443b4a19e5",
+        "PCBLayers/cad-B_Cu.png": "493fac2e159bbb7c9ac0b23ba8468c189b1d143d02fd6fc2862fd83e0a13bfd6"
+      }
+    },
+    "psu": {
+      "sourceSHA256": "0995e2914d04b906b2b0037fb8501b7f3f2249bf38d24e527cdb7b756414cd9a",
+      "sourcePath": "PCB/PSU/PSU.kicad_pcb",
+      "boundsMM": [
+        107.22,
+        77.21,
+        72.31,
+        44.96000000000001
+      ],
+      "textureSize": [
+        1600,
+        995
+      ],
+      "outerVertices": 37,
+      "edgeCutoutLoops": 0,
+      "edgeCircles": 11,
+      "padDrills": 20,
+      "padSlots": 0,
+      "vias": 212,
+      "copperLayers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "textures": {
+        "PCBBoards/psu-F_Cu.png": "8db96a949aae00d9c2b6a8b1e68634eeb19537a63ef6078c23440f27762b22e5",
+        "PCBBoards/psu-In1_Cu.png": "c137414d558d50d180224be7a4356c36bd20273ade00cc92b206787fa1e35343",
+        "PCBBoards/psu-In2_Cu.png": "325869bd93b4d4b24277b945e48c617df506a7bf4c7733049d667680650b8fd0",
+        "PCBBoards/psu-B_Cu.png": "928bc6b31009b96717fa92f3addc2d1b0fae2b687ef48098f917791eaac8381d"
+      }
+    },
+    "modem": {
+      "sourceSHA256": "5fe89d7eb6ec352b0aa2ae9faaf0225de07fe2f5eea14b517647db326c734254",
+      "sourcePath": "PCB/Modem/Modem.kicad_pcb",
+      "boundsMM": [
+        118.37,
+        69.95,
+        64.60999999999999,
+        58.91000000000001
+      ],
+      "textureSize": [
+        1600,
+        1459
+      ],
+      "outerVertices": 46,
+      "edgeCutoutLoops": 2,
+      "edgeCircles": 1,
+      "padDrills": 23,
+      "padSlots": 0,
+      "vias": 344,
+      "copperLayers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "In3.Cu",
+        "In4.Cu",
+        "B.Cu"
+      ],
+      "textures": {
+        "PCBBoards/modem-F_Cu.png": "64136ba02670b8e7c8edd32a98e00d08adaf1d175ed897bd8851f1ff2ffb1595",
+        "PCBBoards/modem-In1_Cu.png": "39dd97e53a3af6f6ac91c766e4cf6fe3c74352aa3b44d4fb69ca028d1d513e2c",
+        "PCBBoards/modem-In2_Cu.png": "9e5089048d9cf11e8a135ccbdd038270fb4397ea011e75996afc0172f1722dba",
+        "PCBBoards/modem-In3_Cu.png": "0256c688b2b90a1982b833474d8439f73ed10e5e2b1713034c1e695cd59a5044",
+        "PCBBoards/modem-In4_Cu.png": "4ec61943e5acdbf8b37d55834740f3c3ba5675958a5d2a2dc54c2e67d279affe",
+        "PCBBoards/modem-B_Cu.png": "6226bc507063834d9656cfec1e616f40060e39995a59804f1c2ba229a930cc75"
+      }
+    },
+    "ram": {
+      "sourceSHA256": "623a375c86afd7ae539e9c076e40ec1e7f182a47b744870362f5af557afc3be0",
+      "sourcePath": "PCB/RAM-16MB/RAM-Module.kicad_pcb",
+      "boundsMM": [
+        109.06,
+        78.42,
+        41.46000000000001,
+        41.599999999999994
+      ],
+      "textureSize": [
+        1600,
+        1605
+      ],
+      "outerVertices": 5,
+      "edgeCutoutLoops": 0,
+      "edgeCircles": 3,
+      "padDrills": 0,
+      "padSlots": 0,
+      "vias": 152,
+      "copperLayers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "textures": {
+        "PCBBoards/ram-F_Cu.png": "4035282a9cd220e127f9438b85aa69ac2d7252d354173e2bdee7c840344ffe95",
+        "PCBBoards/ram-In1_Cu.png": "8769fa79931c2907ba74535097993b16e66cb2357423e63050d8d09d5c59a144",
+        "PCBBoards/ram-In2_Cu.png": "2ab70dec7bdbf3069309afcca91aab23046a7b8fb19a1d4eb3114d502b559431",
+        "PCBBoards/ram-B_Cu.png": "e4ff4abbbc268c94232fd8d93b04d07780020995c63066b4ac539a14c8b483bc"
+      }
+    },
+    "dock": {
+      "sourceSHA256": "f1dfd9b3cef47365fc3253dd5717dfa83568f60a0e3ba37dbb7eb77fb0f8d7a9",
+      "sourcePath": "PCB/DockingStation/DockingStation.kicad_pcb",
+      "boundsMM": [
+        74.6,
+        70.17,
+        147.15,
+        63.2
+      ],
+      "textureSize": [
+        1600,
+        687
+      ],
+      "outerVertices": 11,
+      "edgeCutoutLoops": 0,
+      "edgeCircles": 0,
+      "padDrills": 77,
+      "padSlots": 9,
+      "vias": 290,
+      "copperLayers": [
+        "F.Cu",
+        "In1.Cu",
+        "In2.Cu",
+        "B.Cu"
+      ],
+      "textures": {
+        "PCBBoards/dock-F_Cu.png": "07b830f2e91c0e5cd65e42af96d63056985efbe729e987520d25f3b00dc81530",
+        "PCBBoards/dock-In1_Cu.png": "192447820a8d4145033c7b4f31323fdb6fc64e4a25fd33c4e368bd408864fff3",
+        "PCBBoards/dock-In2_Cu.png": "28731bf6f4b3e38e65765142d2cf762d5bbd9c557758e8bd3c453453fdea9847",
+        "PCBBoards/dock-B_Cu.png": "90bfdc306e25ab6854131f4f0da1846edffb05d4ce65e9b92c905819335a9523"
+      }
+    }
+  }
+}
